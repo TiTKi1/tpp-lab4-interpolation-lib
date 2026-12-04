@@ -12,3 +12,8 @@ cmake_install.cmake
 Makefile
 SDK_InterpolationLib.zip
 *.zip
+
+# Labs with their own repositories (nested git repos)
+Lab7_ShortestPaths/
+Lab8/
+Lab11_Functional/
